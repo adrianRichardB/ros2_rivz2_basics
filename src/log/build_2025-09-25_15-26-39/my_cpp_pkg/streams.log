@@ -1,0 +1,27 @@
+[0.017s] Invoking command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=4 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --build /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg -- -j8 -l8
+[0.158s] [ 50%] Built target my_first_node
+[0.170s] [ 75%] Building CXX object CMakeFiles/my_subscriber_node.dir/src/my_subscriber_node.cpp.o
+[4.252s] [100%] Linking CXX executable my_subscriber_node
+[4.343s] [100%] Built target my_subscriber_node
+[4.356s] Invoked command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=4 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --build /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg -- -j8 -l8
+[4.373s] Invoking command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=4 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --install /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg
+[4.385s] -- Install configuration: ""
+[4.385s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/lib/my_cpp_pkg/my_first_node
+[4.386s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/lib/my_cpp_pkg/my_subscriber_node
+[4.386s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/launch/pub_sub_launch.py
+[4.386s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/my_cpp_pkg
+[4.386s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/my_cpp_pkg
+[4.386s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.sh
+[4.386s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.dsv
+[4.386s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.sh
+[4.386s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.dsv
+[4.386s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.bash
+[4.386s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.sh
+[4.386s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.zsh
+[4.387s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.dsv
+[4.387s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/package.dsv
+[4.387s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/ament_index/resource_index/packages/my_cpp_pkg
+[4.387s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig.cmake
+[4.387s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig-version.cmake
+[4.387s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/package.xml
+[4.388s] Invoked command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=4 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --install /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg

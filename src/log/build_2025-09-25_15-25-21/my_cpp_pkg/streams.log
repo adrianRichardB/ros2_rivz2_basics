@@ -1,0 +1,96 @@
+[0.017s] Invoking command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=4 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake /Users/adrianrichardbenjamin/ros2_ws/src/my_cpp_pkg -DCMAKE_INSTALL_PREFIX=/Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg
+[0.085s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.085s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.085s]   CMake.
+[0.085s] 
+[0.085s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.085s]   to tell CMake that the project requires at least <min> but has been updated
+[0.085s]   to work with policies introduced by <max> or earlier.
+[0.085s] 
+[0.085s] 
+[8.679s] -- The C compiler identification is Clang 19.1.7
+[8.846s] -- The CXX compiler identification is Clang 19.1.7
+[8.894s] -- Detecting C compiler ABI info
+[10.750s] -- Detecting C compiler ABI info - done
+[10.755s] -- Check for working C compiler: /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/arm64-apple-darwin20.0.0-clang - skipped
+[10.756s] -- Detecting C compile features
+[10.756s] -- Detecting C compile features - done
+[10.762s] -- Detecting CXX compiler ABI info
+[10.907s] -- Detecting CXX compiler ABI info - done
+[10.913s] -- Check for working CXX compiler: /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/arm64-apple-darwin20.0.0-clang++ - skipped
+[10.913s] -- Detecting CXX compile features
+[10.914s] -- Detecting CXX compile features - done
+[10.934s] -- Found ament_cmake: 1.3.12 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/ament_cmake/cmake)
+[11.032s] -- Found Python3: /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/python3 (found version "3.11.13") found components: Interpreter
+[11.233s] -- Found rclcpp: 16.0.13 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rclcpp/cmake)
+[11.373s] -- Found rosidl_generator_c: 3.1.6 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rosidl_generator_c/cmake)
+[11.393s] -- Found rosidl_adapter: 3.1.6 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rosidl_adapter/cmake)
+[11.422s] -- Found rosidl_generator_cpp: 3.1.6 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rosidl_generator_cpp/cmake)
+[11.455s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[11.500s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[12.304s] -- Checking for module 'yaml-0.1'
+[12.411s] --   Found yaml-0.1, version 0.2.5
+[12.679s] -- Found rmw_implementation_cmake: 6.1.2 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rmw_implementation_cmake/cmake)
+[12.690s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rmw_cyclonedds_cpp/cmake)
+[12.767s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[12.798s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[12.957s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[12.957s] -- Found Threads: TRUE
+[13.059s] -- Found std_msgs: 4.9.0 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/std_msgs/cmake)
+[13.091s] -- Found ament_lint_auto: 0.12.12 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/ament_lint_auto/cmake)
+[13.228s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[13.228s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/Users/adrianrichardbenjamin/ros2_ws/src/my_cpp_pkg/include>
+[13.228s] -- Configured cppcheck exclude dirs and/or files: 
+[13.229s] -- Added test 'flake8' to check Python code syntax and style conventions
+[13.230s] -- Added test 'lint_cmake' to check CMake code style
+[13.231s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[13.233s] -- Added test 'uncrustify' to check C / C++ code style
+[13.233s] -- Configured uncrustify additional arguments: 
+[13.234s] -- Added test 'xmllint' to check XML markup files
+[13.237s] -- Configuring done (13.2s)
+[13.702s] -- Generating done (0.5s)
+[13.707s] -- Build files have been written to: /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg
+[13.713s] Invoked command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=4 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake /Users/adrianrichardbenjamin/ros2_ws/src/my_cpp_pkg -DCMAKE_INSTALL_PREFIX=/Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg
+[13.715s] Invoking command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=4 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --build /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg -- -j8 -l8
+[13.797s] [ 50%] Building CXX object CMakeFiles/my_first_node.dir/src/my_first_node.cpp.o
+[13.797s] [ 50%] Building CXX object CMakeFiles/my_subscriber_node.dir/src/my_subscriber_node.cpp.o
+[14.757s] /Users/adrianrichardbenjamin/ros2_ws/src/my_cpp_pkg/src/my_subscriber_node.cpp:15:68: warning: format specifies type 'char *' but the argument has type 'size_t' (aka 'unsigned long') [-Wformat]
+[14.757s]    15 |     RCLCPP_INFO(this->get_logger(), "I heard: and the sum is '%s'",sum_);
+[14.757s]       |                                                               ~~   ^~~~
+[14.757s]       |                                                               %zu
+[14.757s] /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rclcpp/rclcpp/logging.hpp:537:7: note: expanded from macro 'RCLCPP_INFO'
+[14.757s]   537 |       __VA_ARGS__); \
+[14.757s]       |       ^~~~~~~~~~~
+[14.757s] /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rcutils/rcutils/logging_macros.h:510:5: note: expanded from macro 'RCUTILS_LOG_INFO_NAMED'
+[14.757s]   510 |     __VA_ARGS__)
+[14.757s]       |     ^~~~~~~~~~~
+[14.757s] /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rcutils/rcutils/logging_macros.h:79:64: note: expanded from macro 'RCUTILS_LOG_COND_NAMED'
+[14.757s]    79 |       rcutils_log(&__rcutils_logging_location, severity, name, __VA_ARGS__); \
+[14.757s]       |                                                                ^~~~~~~~~~~
+[15.975s] [ 75%] Linking CXX executable my_first_node
+[16.057s] [ 75%] Built target my_first_node
+[17.216s] 1 warning generated.
+[17.235s] [100%] Linking CXX executable my_subscriber_node
+[17.307s] [100%] Built target my_subscriber_node
+[17.321s] Invoked command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=4 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --build /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg -- -j8 -l8
+[17.368s] Invoking command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=4 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --install /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg
+[17.379s] -- Install configuration: ""
+[17.379s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/lib/my_cpp_pkg/my_first_node
+[17.379s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/lib/my_cpp_pkg/my_subscriber_node
+[17.380s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/launch/pub_sub_launch.py
+[17.380s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/my_cpp_pkg
+[17.380s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/my_cpp_pkg
+[17.380s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.sh
+[17.380s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.dsv
+[17.381s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.sh
+[17.381s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.dsv
+[17.381s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.bash
+[17.381s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.sh
+[17.381s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.zsh
+[17.382s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.dsv
+[17.382s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/package.dsv
+[17.382s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/ament_index/resource_index/packages/my_cpp_pkg
+[17.383s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig.cmake
+[17.383s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig-version.cmake
+[17.383s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/package.xml
+[17.384s] Invoked command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=4 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --install /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg

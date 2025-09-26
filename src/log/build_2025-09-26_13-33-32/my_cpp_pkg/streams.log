@@ -1,0 +1,68 @@
+[0.027s] Invoking command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/adrianrichardbenjamin/miniconda3/envs/ros_env CONDA_PROMPT_MODIFIER=(base) SHLVL=2 _=/usr/bin/env /opt/homebrew/bin/cmake --build /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg -- -j8 -l8
+[0.638s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.638s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.638s]   CMake.
+[0.638s] 
+[0.638s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.638s]   to tell CMake that the project requires at least <min> but has been updated
+[0.638s]   to work with policies introduced by <max> or earlier.
+[0.638s] 
+[0.638s] 
+[0.739s] -- Found ament_cmake: 1.3.12 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/ament_cmake/cmake)
+[0.919s] -- Found rclcpp: 16.0.13 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rclcpp/cmake)
+[0.983s] -- Found rosidl_generator_c: 3.1.6 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rosidl_generator_c/cmake)
+[0.988s] -- Found rosidl_adapter: 3.1.6 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rosidl_adapter/cmake)
+[1.002s] -- Found rosidl_generator_cpp: 3.1.6 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rosidl_generator_cpp/cmake)
+[1.023s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.047s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.317s] -- Found rmw_implementation_cmake: 6.1.2 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rmw_implementation_cmake/cmake)
+[1.321s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rmw_cyclonedds_cpp/cmake)
+[1.363s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[1.442s] -- Found std_msgs: 4.9.0 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/std_msgs/cmake)
+[1.475s] -- Found example_interfaces: 0.9.3 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/example_interfaces/cmake)
+[1.584s] -- Found ament_lint_auto: 0.12.12 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/ament_lint_auto/cmake)
+[1.656s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.656s] -- Configured cppcheck include dirs: 
+[1.657s] -- Configured cppcheck exclude dirs and/or files: 
+[1.657s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.657s] -- Added test 'lint_cmake' to check CMake code style
+[1.658s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.659s] -- Added test 'uncrustify' to check C / C++ code style
+[1.659s] -- Configured uncrustify additional arguments: 
+[1.660s] -- Added test 'xmllint' to check XML markup files
+[1.663s] -- Configuring done (1.0s)
+[1.721s] -- Generating done (0.1s)
+[1.728s] -- Build files have been written to: /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg
+[1.780s] [ 16%] Building CXX object CMakeFiles/aeb_control_node.dir/src/aeb_control_node.cpp.o
+[6.470s] [ 33%] Linking CXX executable aeb_control_node
+[6.647s] [ 33%] Built target aeb_control_node
+[6.684s] [ 50%] Building CXX object CMakeFiles/vehicle_controller_node.dir/src/vehicle_controller_node.cpp.o
+[10.491s] [ 66%] Linking CXX executable vehicle_controller_node
+[10.575s] [ 66%] Built target vehicle_controller_node
+[10.608s] [ 83%] Building CXX object CMakeFiles/object_detection_node.dir/src/object_detection_node.cpp.o
+[13.001s] [100%] Linking CXX executable object_detection_node
+[13.083s] [100%] Built target object_detection_node
+[13.118s] Invoked command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/adrianrichardbenjamin/miniconda3/envs/ros_env CONDA_PROMPT_MODIFIER=(base) SHLVL=2 _=/usr/bin/env /opt/homebrew/bin/cmake --build /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg -- -j8 -l8
+[13.250s] Invoking command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/adrianrichardbenjamin/miniconda3/envs/ros_env CONDA_PROMPT_MODIFIER=(base) SHLVL=2 _=/usr/bin/env /opt/homebrew/bin/cmake --install /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg
+[13.258s] -- Install configuration: ""
+[13.258s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/lib/my_cpp_pkg/aeb_control_node
+[13.258s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/lib/my_cpp_pkg/object_detection_node
+[13.258s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/lib/my_cpp_pkg/vehicle_controller_node
+[13.259s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/launch
+[13.259s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/launch/aeb_launch.py
+[13.260s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/my_cpp_pkg
+[13.260s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/my_cpp_pkg
+[13.261s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.sh
+[13.261s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.dsv
+[13.262s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.sh
+[13.262s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.dsv
+[13.262s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.bash
+[13.262s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.sh
+[13.262s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.zsh
+[13.262s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.dsv
+[13.263s] -- Installing: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/package.dsv
+[13.264s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/ament_index/resource_index/packages/my_cpp_pkg
+[13.264s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig.cmake
+[13.264s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig-version.cmake
+[13.265s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_ws/src/install/my_cpp_pkg/share/my_cpp_pkg/package.xml
+[13.267s] Invoked command in '/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/adrianrichardbenjamin/miniconda3/envs/ros_env CONDA_PROMPT_MODIFIER=(base) SHLVL=2 _=/usr/bin/env /opt/homebrew/bin/cmake --install /Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg

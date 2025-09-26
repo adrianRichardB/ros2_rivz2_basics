@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/adrianrichardbenjamin/ros2_ws/my_cpp_pkg/src",
+      "program": "/Users/adrianrichardbenjamin/ros2_ws/my_cpp_pkg/src/build/Debug/outDebug"
+    }
+  ]
+}

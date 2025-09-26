@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/adrianrichardbenjamin/ros2_ws/src/build/my_cpp_pkg/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
