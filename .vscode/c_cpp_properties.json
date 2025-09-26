@@ -10,7 +10,8 @@
                 "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rcutils",
                 "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rmw",
                 "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/std_msgs",
-                "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rosidl_runtime_cpp"
+                "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rosidl_runtime_cpp",
+                "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/tf2/tf2/LinearMath"
             ],
             "compilerPath": "/usr/bin/clang",
             "cStandard": "c17",

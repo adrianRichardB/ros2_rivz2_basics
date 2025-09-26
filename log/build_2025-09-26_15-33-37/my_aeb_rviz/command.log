@@ -1,0 +1,4 @@
+Invoking command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /opt/homebrew/bin/cmake --build /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz -- -j8 -l8
+Invoked command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /opt/homebrew/bin/cmake --build /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz -- -j8 -l8
+Invoking command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /opt/homebrew/bin/cmake --install /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz
+Invoked command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /opt/homebrew/bin/cmake --install /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz
