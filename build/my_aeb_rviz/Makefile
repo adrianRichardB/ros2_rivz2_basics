@@ -48,10 +48,10 @@ cmake_force:
 SHELL = /bin/sh
 
 # The CMake executable.
-CMAKE_COMMAND = /opt/homebrew/bin/cmake
+CMAKE_COMMAND = /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake
 
 # The command to remove a file.
-RM = /opt/homebrew/bin/cmake -E rm -f
+RM = /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake -E rm -f
 
 # Escaping for special characters.
 EQUALS = =
@@ -68,7 +68,7 @@ CMAKE_BINARY_DIR = /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz
 # Special rule for the target test
 test:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running tests..."
-	/opt/homebrew/bin/ctest $(ARGS)
+	/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/ctest $(ARGS)
 .PHONY : test
 
 # Special rule for the target test
@@ -78,7 +78,7 @@ test/fast: test
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake cache editor..."
-	/opt/homebrew/bin/ccmake -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+	/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/ccmake -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
 .PHONY : edit_cache
 
 # Special rule for the target edit_cache
@@ -88,7 +88,7 @@ edit_cache/fast: edit_cache
 # Special rule for the target rebuild_cache
 rebuild_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake to regenerate build system..."
-	/opt/homebrew/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+	/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
 .PHONY : rebuild_cache
 
 # Special rule for the target rebuild_cache
@@ -107,37 +107,37 @@ list_install_components/fast: list_install_components
 # Special rule for the target install
 install: preinstall
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
-	/opt/homebrew/bin/cmake -P cmake_install.cmake
+	/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake -P cmake_install.cmake
 .PHONY : install
 
 # Special rule for the target install
 install/fast: preinstall/fast
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
-	/opt/homebrew/bin/cmake -P cmake_install.cmake
+	/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake -P cmake_install.cmake
 .PHONY : install/fast
 
 # Special rule for the target install/local
 install/local: preinstall
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
-	/opt/homebrew/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+	/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
 .PHONY : install/local
 
 # Special rule for the target install/local
 install/local/fast: preinstall/fast
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
-	/opt/homebrew/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+	/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
 .PHONY : install/local/fast
 
 # Special rule for the target install/strip
 install/strip: preinstall
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
-	/opt/homebrew/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
+	/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
 .PHONY : install/strip
 
 # Special rule for the target install/strip
 install/strip/fast: preinstall/fast
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
-	/opt/homebrew/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
+	/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
 .PHONY : install/strip/fast
 
 # The main all target
@@ -198,115 +198,152 @@ my_aeb_rviz_uninstall/fast:
 .PHONY : my_aeb_rviz_uninstall/fast
 
 #=============================================================================
-# Target rules for targets named aeb_controller_node
+# Target rules for targets named aeb_control_node
 
 # Build rule for target.
-aeb_controller_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 aeb_controller_node
-.PHONY : aeb_controller_node
+aeb_control_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 aeb_control_node
+.PHONY : aeb_control_node
 
 # fast build rule for target.
-aeb_controller_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_controller_node.dir/build.make CMakeFiles/aeb_controller_node.dir/build
-.PHONY : aeb_controller_node/fast
+aeb_control_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_control_node.dir/build.make CMakeFiles/aeb_control_node.dir/build
+.PHONY : aeb_control_node/fast
 
 #=============================================================================
-# Target rules for targets named fake_obstacle_node
+# Target rules for targets named vehicle_node
 
 # Build rule for target.
-fake_obstacle_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 fake_obstacle_node
-.PHONY : fake_obstacle_node
+vehicle_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vehicle_node
+.PHONY : vehicle_node
 
 # fast build rule for target.
-fake_obstacle_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_obstacle_node.dir/build.make CMakeFiles/fake_obstacle_node.dir/build
-.PHONY : fake_obstacle_node/fast
+vehicle_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vehicle_node.dir/build.make CMakeFiles/vehicle_node.dir/build
+.PHONY : vehicle_node/fast
 
 #=============================================================================
-# Target rules for targets named fake_robot_node
+# Target rules for targets named object_detection_node
 
 # Build rule for target.
-fake_robot_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 fake_robot_node
-.PHONY : fake_robot_node
+object_detection_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 object_detection_node
+.PHONY : object_detection_node
 
 # fast build rule for target.
-fake_robot_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_robot_node.dir/build.make CMakeFiles/fake_robot_node.dir/build
-.PHONY : fake_robot_node/fast
+object_detection_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_detection_node.dir/build.make CMakeFiles/object_detection_node.dir/build
+.PHONY : object_detection_node/fast
 
-src/drive_forward_node.o: src/drive_forward_node.cpp.o
-.PHONY : src/drive_forward_node.o
+#=============================================================================
+# Target rules for targets named aeb_visualizer_node
 
-# target to build an object file
-src/drive_forward_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_controller_node.dir/build.make CMakeFiles/aeb_controller_node.dir/src/drive_forward_node.cpp.o
-.PHONY : src/drive_forward_node.cpp.o
+# Build rule for target.
+aeb_visualizer_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 aeb_visualizer_node
+.PHONY : aeb_visualizer_node
 
-src/drive_forward_node.i: src/drive_forward_node.cpp.i
-.PHONY : src/drive_forward_node.i
+# fast build rule for target.
+aeb_visualizer_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_visualizer_node.dir/build.make CMakeFiles/aeb_visualizer_node.dir/build
+.PHONY : aeb_visualizer_node/fast
 
-# target to preprocess a source file
-src/drive_forward_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_controller_node.dir/build.make CMakeFiles/aeb_controller_node.dir/src/drive_forward_node.cpp.i
-.PHONY : src/drive_forward_node.cpp.i
-
-src/drive_forward_node.s: src/drive_forward_node.cpp.s
-.PHONY : src/drive_forward_node.s
-
-# target to generate assembly for a file
-src/drive_forward_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_controller_node.dir/build.make CMakeFiles/aeb_controller_node.dir/src/drive_forward_node.cpp.s
-.PHONY : src/drive_forward_node.cpp.s
-
-src/fake_obstacle_node.o: src/fake_obstacle_node.cpp.o
-.PHONY : src/fake_obstacle_node.o
+src/aeb_control_node.o: src/aeb_control_node.cpp.o
+.PHONY : src/aeb_control_node.o
 
 # target to build an object file
-src/fake_obstacle_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_obstacle_node.dir/build.make CMakeFiles/fake_obstacle_node.dir/src/fake_obstacle_node.cpp.o
-.PHONY : src/fake_obstacle_node.cpp.o
+src/aeb_control_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_control_node.dir/build.make CMakeFiles/aeb_control_node.dir/src/aeb_control_node.cpp.o
+.PHONY : src/aeb_control_node.cpp.o
 
-src/fake_obstacle_node.i: src/fake_obstacle_node.cpp.i
-.PHONY : src/fake_obstacle_node.i
+src/aeb_control_node.i: src/aeb_control_node.cpp.i
+.PHONY : src/aeb_control_node.i
 
 # target to preprocess a source file
-src/fake_obstacle_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_obstacle_node.dir/build.make CMakeFiles/fake_obstacle_node.dir/src/fake_obstacle_node.cpp.i
-.PHONY : src/fake_obstacle_node.cpp.i
+src/aeb_control_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_control_node.dir/build.make CMakeFiles/aeb_control_node.dir/src/aeb_control_node.cpp.i
+.PHONY : src/aeb_control_node.cpp.i
 
-src/fake_obstacle_node.s: src/fake_obstacle_node.cpp.s
-.PHONY : src/fake_obstacle_node.s
+src/aeb_control_node.s: src/aeb_control_node.cpp.s
+.PHONY : src/aeb_control_node.s
 
 # target to generate assembly for a file
-src/fake_obstacle_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_obstacle_node.dir/build.make CMakeFiles/fake_obstacle_node.dir/src/fake_obstacle_node.cpp.s
-.PHONY : src/fake_obstacle_node.cpp.s
+src/aeb_control_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_control_node.dir/build.make CMakeFiles/aeb_control_node.dir/src/aeb_control_node.cpp.s
+.PHONY : src/aeb_control_node.cpp.s
 
-src/fake_robot_node.o: src/fake_robot_node.cpp.o
-.PHONY : src/fake_robot_node.o
+src/aeb_visualizer_node.o: src/aeb_visualizer_node.cpp.o
+.PHONY : src/aeb_visualizer_node.o
 
 # target to build an object file
-src/fake_robot_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_robot_node.dir/build.make CMakeFiles/fake_robot_node.dir/src/fake_robot_node.cpp.o
-.PHONY : src/fake_robot_node.cpp.o
+src/aeb_visualizer_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_visualizer_node.dir/build.make CMakeFiles/aeb_visualizer_node.dir/src/aeb_visualizer_node.cpp.o
+.PHONY : src/aeb_visualizer_node.cpp.o
 
-src/fake_robot_node.i: src/fake_robot_node.cpp.i
-.PHONY : src/fake_robot_node.i
+src/aeb_visualizer_node.i: src/aeb_visualizer_node.cpp.i
+.PHONY : src/aeb_visualizer_node.i
 
 # target to preprocess a source file
-src/fake_robot_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_robot_node.dir/build.make CMakeFiles/fake_robot_node.dir/src/fake_robot_node.cpp.i
-.PHONY : src/fake_robot_node.cpp.i
+src/aeb_visualizer_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_visualizer_node.dir/build.make CMakeFiles/aeb_visualizer_node.dir/src/aeb_visualizer_node.cpp.i
+.PHONY : src/aeb_visualizer_node.cpp.i
 
-src/fake_robot_node.s: src/fake_robot_node.cpp.s
-.PHONY : src/fake_robot_node.s
+src/aeb_visualizer_node.s: src/aeb_visualizer_node.cpp.s
+.PHONY : src/aeb_visualizer_node.s
 
 # target to generate assembly for a file
-src/fake_robot_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_robot_node.dir/build.make CMakeFiles/fake_robot_node.dir/src/fake_robot_node.cpp.s
-.PHONY : src/fake_robot_node.cpp.s
+src/aeb_visualizer_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_visualizer_node.dir/build.make CMakeFiles/aeb_visualizer_node.dir/src/aeb_visualizer_node.cpp.s
+.PHONY : src/aeb_visualizer_node.cpp.s
+
+src/object_detection_node.o: src/object_detection_node.cpp.o
+.PHONY : src/object_detection_node.o
+
+# target to build an object file
+src/object_detection_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_detection_node.dir/build.make CMakeFiles/object_detection_node.dir/src/object_detection_node.cpp.o
+.PHONY : src/object_detection_node.cpp.o
+
+src/object_detection_node.i: src/object_detection_node.cpp.i
+.PHONY : src/object_detection_node.i
+
+# target to preprocess a source file
+src/object_detection_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_detection_node.dir/build.make CMakeFiles/object_detection_node.dir/src/object_detection_node.cpp.i
+.PHONY : src/object_detection_node.cpp.i
+
+src/object_detection_node.s: src/object_detection_node.cpp.s
+.PHONY : src/object_detection_node.s
+
+# target to generate assembly for a file
+src/object_detection_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_detection_node.dir/build.make CMakeFiles/object_detection_node.dir/src/object_detection_node.cpp.s
+.PHONY : src/object_detection_node.cpp.s
+
+src/vehicle_node.o: src/vehicle_node.cpp.o
+.PHONY : src/vehicle_node.o
+
+# target to build an object file
+src/vehicle_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vehicle_node.dir/build.make CMakeFiles/vehicle_node.dir/src/vehicle_node.cpp.o
+.PHONY : src/vehicle_node.cpp.o
+
+src/vehicle_node.i: src/vehicle_node.cpp.i
+.PHONY : src/vehicle_node.i
+
+# target to preprocess a source file
+src/vehicle_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vehicle_node.dir/build.make CMakeFiles/vehicle_node.dir/src/vehicle_node.cpp.i
+.PHONY : src/vehicle_node.cpp.i
+
+src/vehicle_node.s: src/vehicle_node.cpp.s
+.PHONY : src/vehicle_node.s
+
+# target to generate assembly for a file
+src/vehicle_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vehicle_node.dir/build.make CMakeFiles/vehicle_node.dir/src/vehicle_node.cpp.s
+.PHONY : src/vehicle_node.cpp.s
 
 # Help Target
 help:
@@ -323,18 +360,22 @@ help:
 	@echo "... test"
 	@echo "... my_aeb_rviz_uninstall"
 	@echo "... uninstall"
-	@echo "... aeb_controller_node"
-	@echo "... fake_obstacle_node"
-	@echo "... fake_robot_node"
-	@echo "... src/drive_forward_node.o"
-	@echo "... src/drive_forward_node.i"
-	@echo "... src/drive_forward_node.s"
-	@echo "... src/fake_obstacle_node.o"
-	@echo "... src/fake_obstacle_node.i"
-	@echo "... src/fake_obstacle_node.s"
-	@echo "... src/fake_robot_node.o"
-	@echo "... src/fake_robot_node.i"
-	@echo "... src/fake_robot_node.s"
+	@echo "... aeb_control_node"
+	@echo "... aeb_visualizer_node"
+	@echo "... object_detection_node"
+	@echo "... vehicle_node"
+	@echo "... src/aeb_control_node.o"
+	@echo "... src/aeb_control_node.i"
+	@echo "... src/aeb_control_node.s"
+	@echo "... src/aeb_visualizer_node.o"
+	@echo "... src/aeb_visualizer_node.i"
+	@echo "... src/aeb_visualizer_node.s"
+	@echo "... src/object_detection_node.o"
+	@echo "... src/object_detection_node.i"
+	@echo "... src/object_detection_node.s"
+	@echo "... src/vehicle_node.o"
+	@echo "... src/vehicle_node.i"
+	@echo "... src/vehicle_node.s"
 .PHONY : help
 
 

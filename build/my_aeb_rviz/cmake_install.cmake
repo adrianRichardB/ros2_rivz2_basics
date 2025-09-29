@@ -38,51 +38,64 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz" TYPE EXECUTABLE FILES "/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/aeb_controller_node")
-  if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/aeb_controller_node" AND
-     NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/aeb_controller_node")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz" TYPE EXECUTABLE FILES "/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/aeb_control_node")
+  if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/aeb_control_node" AND
+     NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/aeb_control_node")
     if(CMAKE_INSTALL_DO_STRIP)
-      execute_process(COMMAND "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/arm64-apple-darwin20.0.0-strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/aeb_controller_node")
+      execute_process(COMMAND "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/arm64-apple-darwin20.0.0-strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/aeb_control_node")
     endif()
   endif()
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  include("/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles/aeb_controller_node.dir/install-cxx-module-bmi-noconfig.cmake" OPTIONAL)
+  include("/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles/aeb_control_node.dir/install-cxx-module-bmi-noconfig.cmake" OPTIONAL)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz" TYPE EXECUTABLE FILES "/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/fake_obstacle_node")
-  if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/fake_obstacle_node" AND
-     NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/fake_obstacle_node")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz" TYPE EXECUTABLE FILES "/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/vehicle_node")
+  if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/vehicle_node" AND
+     NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/vehicle_node")
     if(CMAKE_INSTALL_DO_STRIP)
-      execute_process(COMMAND "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/arm64-apple-darwin20.0.0-strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/fake_obstacle_node")
+      execute_process(COMMAND "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/arm64-apple-darwin20.0.0-strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/vehicle_node")
     endif()
   endif()
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  include("/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles/fake_obstacle_node.dir/install-cxx-module-bmi-noconfig.cmake" OPTIONAL)
+  include("/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles/vehicle_node.dir/install-cxx-module-bmi-noconfig.cmake" OPTIONAL)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz" TYPE EXECUTABLE FILES "/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/fake_robot_node")
-  if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/fake_robot_node" AND
-     NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/fake_robot_node")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz" TYPE EXECUTABLE FILES "/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/object_detection_node")
+  if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/object_detection_node" AND
+     NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/object_detection_node")
     if(CMAKE_INSTALL_DO_STRIP)
-      execute_process(COMMAND "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/arm64-apple-darwin20.0.0-strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/fake_robot_node")
+      execute_process(COMMAND "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/arm64-apple-darwin20.0.0-strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/object_detection_node")
     endif()
   endif()
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  include("/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles/fake_robot_node.dir/install-cxx-module-bmi-noconfig.cmake" OPTIONAL)
+  include("/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles/object_detection_node.dir/install-cxx-module-bmi-noconfig.cmake" OPTIONAL)
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz" TYPE EXECUTABLE FILES "/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/aeb_visualizer_node")
+  if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/aeb_visualizer_node" AND
+     NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/aeb_visualizer_node")
+    if(CMAKE_INSTALL_DO_STRIP)
+      execute_process(COMMAND "/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/arm64-apple-darwin20.0.0-strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/my_aeb_rviz/aeb_visualizer_node")
+    endif()
+  endif()
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  include("/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles/aeb_visualizer_node.dir/install-cxx-module-bmi-noconfig.cmake" OPTIONAL)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/my_aeb_rviz" TYPE DIRECTORY FILES
     "/Users/adrianrichardbenjamin/ros2_rviz_aeb/src/my_aeb_rviz/launch"
-    "/Users/adrianrichardbenjamin/ros2_rviz_aeb/src/my_aeb_rviz/urdf"
     "/Users/adrianrichardbenjamin/ros2_rviz_aeb/src/my_aeb_rviz/config"
     )
 endif()

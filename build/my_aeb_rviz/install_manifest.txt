@@ -1,8 +1,8 @@
-/Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/aeb_controller_node
-/Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/fake_obstacle_node
-/Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/fake_robot_node
+/Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/aeb_control_node
+/Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/vehicle_node
+/Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/object_detection_node
+/Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/aeb_visualizer_node
 /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/launch/rviz_sim.launch.py
-/Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/urdf/simple_bot.urdf
 /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/config/aeb_config.rviz
 /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/ament_index/resource_index/package_run_dependencies/my_aeb_rviz
 /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/ament_index/resource_index/parent_prefix_path/my_aeb_rviz

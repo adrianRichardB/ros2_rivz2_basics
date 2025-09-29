@@ -9,43 +9,38 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(std_msgs REQUIRED)
-find_package(geometry_msgs REQUIRED)
-find_package(nav_msgs REQUIRED)
-find_package(tf2_ros REQUIRED)    
-find_package(sensor_msgs REQUIRED)
+find_package(visualization_msgs REQUIRED)
 
-add_executable(aeb_controller_node src/drive_forward_node.cpp)
-ament_target_dependencies(aeb_controller_node rclcpp geometry_msgs sensor_msgs)
+# Add executable for the AEB controller node
+add_executable(aeb_control_node src/aeb_control_node.cpp)
+ament_target_dependencies(aeb_control_node rclcpp std_msgs)
 
-# Add the new fake obstacle node
-add_executable(fake_obstacle_node src/fake_obstacle_node.cpp)
-ament_target_dependencies(fake_obstacle_node rclcpp sensor_msgs)
+# Add executable for the vehicle node
+add_executable(vehicle_node src/vehicle_node.cpp)
+ament_target_dependencies(vehicle_node rclcpp std_msgs)
 
-# CORRECTED BLOCK FOR FAKE_ROBOT_NODE
-add_executable(fake_robot_node src/fake_robot_node.cpp)
-ament_target_dependencies(fake_robot_node 
-  rclcpp 
-  geometry_msgs 
-  nav_msgs 
-  tf2_ros
-)
+# Add executable for the object detection node
+add_executable(object_detection_node src/object_detection_node.cpp)
+ament_target_dependencies(object_detection_node rclcpp std_msgs)
 
+# Add executable for the visualizer node
+add_executable(aeb_visualizer_node src/aeb_visualizer_node.cpp)
+ament_target_dependencies(aeb_visualizer_node rclcpp std_msgs visualization_msgs)
+
+# Install the executables
 install(TARGETS
-  aeb_controller_node
-  fake_obstacle_node
-  fake_robot_node
+  aeb_control_node
+  vehicle_node
+  object_detection_node
+  aeb_visualizer_node
   DESTINATION lib/${PROJECT_NAME}
 )
 
-if(BUILD_TESTING)
-  find_package(ament_lint_auto REQUIRED)
-  set(ament_cmake_copyright_FOUND TRUE)
-  set(ament_cmake_cpplint_FOUND TRUE)
-  ament_lint_auto_find_test_dependencies()
-endif()
-
-install(
-  DIRECTORY launch urdf config
+# --- THIS IS THE NEW, IMPORTANT PART ---
+# Install the launch and config files
+install(DIRECTORY
+  launch
+  config
   DESTINATION share/${PROJECT_NAME}
 )
 

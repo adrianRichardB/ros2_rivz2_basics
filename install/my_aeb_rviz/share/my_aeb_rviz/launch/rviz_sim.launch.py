@@ -6,45 +6,51 @@ from launch_ros.actions import Node
 def generate_launch_description():
     pkg_share = get_package_share_directory('my_aeb_rviz')
     urdf_path = os.path.join(pkg_share, 'urdf', 'simple_bot.urdf')
-
-    robot_state_publisher = Node(
-        package='robot_state_publisher',
-        executable='robot_state_publisher',
-        output='screen',
-        parameters=[{'robot_description': open(urdf_path).read()}]
+    pkg_name = "my_aeb_rviz"
+    object_detection_node = Node(
+        package=pkg_name,
+        executable='object_detection_node',
+        name='object_detection_node',
+        output='screen'
     )
-
-    fake_robot_node = Node(
-        package='my_aeb_rviz',
-        executable='fake_robot_node',
+    
+    # Node for the Vehicle
+    vehicle_node = Node(
+        package=pkg_name,
+        executable='vehicle_node',
+        name='vehicle_node',
+        output='screen'
+    )
+    
+    # Node for the AEB Controller
+    aeb_control_node = Node(
+        package=pkg_name,
+        executable='aeb_control_node',
+        name='aeb_control_node',
         output='screen'
     )
 
-    aeb_controller_node = Node(
-        package='my_aeb_rviz',
-        executable='aeb_controller_node',
+    # Node for the Visualizer
+    aeb_visualizer_node = Node(
+        package=pkg_name,
+        executable='aeb_visualizer_node',
+        name='aeb_visualizer_node',
         output='screen'
     )
-
-    # THIS IS LIKELY THE MISSING PART
-    fake_obstacle_node = Node(
-        package='my_aeb_rviz',
-        executable='fake_obstacle_node',
-        output='screen'
-    )
-
+    
+    # RViz2 Node
     rviz_node = Node(
         package='rviz2',
         executable='rviz2',
         name='rviz2',
+        arguments=['-d', "aeb_config.rviz"],
         output='screen'
     )
 
-    # Make sure all 5 nodes are in this list
     return LaunchDescription([
-        robot_state_publisher,
-        fake_robot_node,
-        aeb_controller_node,
-        fake_obstacle_node,
+        object_detection_node,
+        vehicle_node,
+        aeb_control_node,
+        aeb_visualizer_node,
         rviz_node
     ])

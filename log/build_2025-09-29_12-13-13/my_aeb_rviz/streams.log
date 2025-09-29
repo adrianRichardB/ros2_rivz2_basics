@@ -1,0 +1,48 @@
+[0.022s] Invoking command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --build /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz -- -j8 -l8
+[0.206s] [ 25%] Built target object_detection_node
+[0.206s] [ 50%] Built target vehicle_node
+[0.206s] [ 87%] Built target aeb_visualizer_node
+[0.206s] [ 87%] Building CXX object CMakeFiles/aeb_control_node.dir/src/aeb_control_node.cpp.o
+[1.811s] /Users/adrianrichardbenjamin/ros2_rviz_aeb/src/my_aeb_rviz/src/aeb_control_node.cpp:46:80: warning: format specifies type 'int' but the argument has type 'size_t' (aka 'unsigned long') [-Wformat]
+[1.811s]    46 |     RCLCPP_INFO(this->get_logger(), "Recieving the distance to the AEB: '%d'", distance_);
+[1.811s]       |                                                                          ~~    ^~~~~~~~~
+[1.811s]       |                                                                          %zu
+[1.811s] /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rclcpp/rclcpp/logging.hpp:537:7: note: expanded from macro 'RCLCPP_INFO'
+[1.811s]   537 |       __VA_ARGS__); \
+[1.811s]       |       ^~~~~~~~~~~
+[1.811s] /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rcutils/rcutils/logging_macros.h:510:5: note: expanded from macro 'RCUTILS_LOG_INFO_NAMED'
+[1.811s]   510 |     __VA_ARGS__)
+[1.811s]       |     ^~~~~~~~~~~
+[1.811s] /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rcutils/rcutils/logging_macros.h:79:64: note: expanded from macro 'RCUTILS_LOG_COND_NAMED'
+[1.811s]    79 |       rcutils_log(&__rcutils_logging_location, severity, name, __VA_ARGS__); \
+[1.811s]       |                                                                ^~~~~~~~~~~
+[4.672s] 1 warning generated.
+[4.702s] [100%] Linking CXX executable aeb_control_node
+[4.796s] [100%] Built target aeb_control_node
+[4.810s] Invoked command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --build /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz -- -j8 -l8
+[4.828s] Invoking command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --install /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz
+[4.842s] -- Install configuration: ""
+[4.843s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/aeb_control_node
+[4.845s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/vehicle_node
+[4.845s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/object_detection_node
+[4.845s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/aeb_visualizer_node
+[4.845s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/launch
+[4.845s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/launch/rviz_sim.launch.py
+[4.845s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/config
+[4.846s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/config/aeb_config.rviz
+[4.846s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/ament_index/resource_index/package_run_dependencies/my_aeb_rviz
+[4.846s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/ament_index/resource_index/parent_prefix_path/my_aeb_rviz
+[4.846s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/environment/ament_prefix_path.sh
+[4.846s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/environment/ament_prefix_path.dsv
+[4.846s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/environment/path.sh
+[4.846s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/environment/path.dsv
+[4.846s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/local_setup.bash
+[4.846s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/local_setup.sh
+[4.846s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/local_setup.zsh
+[4.846s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/local_setup.dsv
+[4.846s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/package.dsv
+[4.847s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/ament_index/resource_index/packages/my_aeb_rviz
+[4.847s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/cmake/my_aeb_rvizConfig.cmake
+[4.847s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/cmake/my_aeb_rvizConfig-version.cmake
+[4.847s] -- Up-to-date: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/package.xml
+[4.849s] Invoked command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --install /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz

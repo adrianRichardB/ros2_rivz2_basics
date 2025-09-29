@@ -1,0 +1,14 @@
+/Users/adrianrichardbenjamin/ros2_rviz_aeb/src/my_aeb_rviz/src/aeb_control_node.cpp:46:80: warning: format specifies type 'int' but the argument has type 'size_t' (aka 'unsigned long') [-Wformat]
+   46 |     RCLCPP_INFO(this->get_logger(), "Recieving the distance to the AEB: '%d'", distance_);
+      |                                                                          ~~    ^~~~~~~~~
+      |                                                                          %zu
+/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rclcpp/rclcpp/logging.hpp:537:7: note: expanded from macro 'RCLCPP_INFO'
+  537 |       __VA_ARGS__); \
+      |       ^~~~~~~~~~~
+/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rcutils/rcutils/logging_macros.h:510:5: note: expanded from macro 'RCUTILS_LOG_INFO_NAMED'
+  510 |     __VA_ARGS__)
+      |     ^~~~~~~~~~~
+/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/include/rcutils/rcutils/logging_macros.h:79:64: note: expanded from macro 'RCUTILS_LOG_COND_NAMED'
+   79 |       rcutils_log(&__rcutils_logging_location, severity, name, __VA_ARGS__); \
+      |                                                                ^~~~~~~~~~~
+1 warning generated.

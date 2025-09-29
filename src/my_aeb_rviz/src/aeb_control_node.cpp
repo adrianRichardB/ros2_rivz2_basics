@@ -22,6 +22,7 @@ class AEB_Contol_node : public rclcpp::Node
     }
 
 private:
+    bool braking_active_ = false;
     void timer_callback_distance(const std_msgs::msg::Int32 &msg)
     {
         // calculate the whatever or fallback to false
@@ -40,28 +41,35 @@ private:
         velocity_ = msg.data;
         // boolPublisher_->publish()
     }
+void calculateIfBrake()
+{
+    RCLCPP_INFO(this->get_logger(), "Distance: '%zu', Velocity: '%zu'", distance_, velocity_);
 
-    void calculateIfBrake()
-    {
-                     RCLCPP_INFO(this->get_logger(), "Recieving the distance to the AEB: '%zu'", distance_);
-             RCLCPP_INFO(this->get_logger(), "Recieving the velocity to the AEB : '%zu'", velocity_);
+    double ttc = 100.0; // Default to a very safe Time-to-Collision
 
-        if (distance_ / velocity_ < 2)
-        {
-            auto msg = std_msgs::msg::Bool();
-            msg.data = true;
-            boolPublisher_->publish(msg);
-                         RCLCPP_INFO(this->get_logger(), "Sending out alert from AEB : '%s'", msg.data ? "true" : "false");
-
-        }
-        else
-        {
-            auto msg = std_msgs::msg::Bool();
-            msg.data = false;
-            boolPublisher_->publish(msg);             RCLCPP_INFO(this->get_logger(), "Sending out alert from AEB: '%s'", msg.data ? "true" : "false");
-
-        }
+    // Only calculate TTC if we are moving towards the object
+    if (velocity_ > 0) {
+        ttc = static_cast<double>(distance_) / velocity_;
     }
+
+    // --- Latching Logic ---
+    // Condition to START braking: TTC is too low, and we aren't already braking.
+    if (ttc < 3.0 && !braking_active_) {
+        RCLCPP_INFO(this->get_logger(), "Engaging AEB! TTC is %.2f s", ttc);
+        braking_active_ = true;
+    }
+    // Condition to STOP braking: We are braking, and the object is now a safe distance away.
+    // We use a distance check here because TTC is not useful when stopped.
+    else if (braking_active_ && distance_ > 25) {
+        RCLCPP_INFO(this->get_logger(), "Disengaging AEB. Object is at a safe distance.");
+        braking_active_ = false;
+    }
+
+    auto msg = std_msgs::msg::Bool();
+    msg.data = braking_active_;
+    boolPublisher_->publish(msg);
+    RCLCPP_INFO(this->get_logger(), "Sending out alert from AEB: '%s'", msg.data ? "true" : "false");
+}
     // the variables for subscribing and publishing
     // let's listen to the velcity and the distance object and find the ttc distance / speed apparently
     // making a publisher for true/false for if aeb needs to be involved

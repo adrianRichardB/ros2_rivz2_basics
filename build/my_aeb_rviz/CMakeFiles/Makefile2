@@ -45,10 +45,10 @@ cmake_force:
 SHELL = /bin/sh
 
 # The CMake executable.
-CMAKE_COMMAND = /opt/homebrew/bin/cmake
+CMAKE_COMMAND = /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake
 
 # The command to remove a file.
-RM = /opt/homebrew/bin/cmake -E rm -f
+RM = /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake -E rm -f
 
 # Escaping for special characters.
 EQUALS = =
@@ -63,15 +63,17 @@ CMAKE_BINARY_DIR = /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/aeb_controller_node.dir/all
-all: CMakeFiles/fake_obstacle_node.dir/all
-all: CMakeFiles/fake_robot_node.dir/all
+all: CMakeFiles/aeb_control_node.dir/all
+all: CMakeFiles/vehicle_node.dir/all
+all: CMakeFiles/object_detection_node.dir/all
+all: CMakeFiles/aeb_visualizer_node.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
-codegen: CMakeFiles/aeb_controller_node.dir/codegen
-codegen: CMakeFiles/fake_obstacle_node.dir/codegen
-codegen: CMakeFiles/fake_robot_node.dir/codegen
+codegen: CMakeFiles/aeb_control_node.dir/codegen
+codegen: CMakeFiles/vehicle_node.dir/codegen
+codegen: CMakeFiles/object_detection_node.dir/codegen
+codegen: CMakeFiles/aeb_visualizer_node.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -81,9 +83,10 @@ preinstall:
 # The main recursive "clean" target.
 clean: CMakeFiles/uninstall.dir/clean
 clean: CMakeFiles/my_aeb_rviz_uninstall.dir/clean
-clean: CMakeFiles/aeb_controller_node.dir/clean
-clean: CMakeFiles/fake_obstacle_node.dir/clean
-clean: CMakeFiles/fake_robot_node.dir/clean
+clean: CMakeFiles/aeb_control_node.dir/clean
+clean: CMakeFiles/vehicle_node.dir/clean
+clean: CMakeFiles/object_detection_node.dir/clean
+clean: CMakeFiles/aeb_visualizer_node.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -151,100 +154,132 @@ CMakeFiles/my_aeb_rviz_uninstall.dir/clean:
 .PHONY : CMakeFiles/my_aeb_rviz_uninstall.dir/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/aeb_controller_node.dir
+# Target rules for target CMakeFiles/aeb_control_node.dir
 
 # All Build rule for target.
-CMakeFiles/aeb_controller_node.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_controller_node.dir/build.make CMakeFiles/aeb_controller_node.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_controller_node.dir/build.make CMakeFiles/aeb_controller_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=1,2 "Built target aeb_controller_node"
-.PHONY : CMakeFiles/aeb_controller_node.dir/all
+CMakeFiles/aeb_control_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_control_node.dir/build.make CMakeFiles/aeb_control_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_control_node.dir/build.make CMakeFiles/aeb_control_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=1,2 "Built target aeb_control_node"
+.PHONY : CMakeFiles/aeb_control_node.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/aeb_controller_node.dir/rule: cmake_check_build_system
+CMakeFiles/aeb_control_node.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/aeb_controller_node.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/aeb_control_node.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles 0
-.PHONY : CMakeFiles/aeb_controller_node.dir/rule
+.PHONY : CMakeFiles/aeb_control_node.dir/rule
 
 # Convenience name for target.
-aeb_controller_node: CMakeFiles/aeb_controller_node.dir/rule
-.PHONY : aeb_controller_node
+aeb_control_node: CMakeFiles/aeb_control_node.dir/rule
+.PHONY : aeb_control_node
 
 # codegen rule for target.
-CMakeFiles/aeb_controller_node.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_controller_node.dir/build.make CMakeFiles/aeb_controller_node.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=1,2 "Finished codegen for target aeb_controller_node"
-.PHONY : CMakeFiles/aeb_controller_node.dir/codegen
+CMakeFiles/aeb_control_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_control_node.dir/build.make CMakeFiles/aeb_control_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=1,2 "Finished codegen for target aeb_control_node"
+.PHONY : CMakeFiles/aeb_control_node.dir/codegen
 
 # clean rule for target.
-CMakeFiles/aeb_controller_node.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_controller_node.dir/build.make CMakeFiles/aeb_controller_node.dir/clean
-.PHONY : CMakeFiles/aeb_controller_node.dir/clean
+CMakeFiles/aeb_control_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_control_node.dir/build.make CMakeFiles/aeb_control_node.dir/clean
+.PHONY : CMakeFiles/aeb_control_node.dir/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/fake_obstacle_node.dir
+# Target rules for target CMakeFiles/vehicle_node.dir
 
 # All Build rule for target.
-CMakeFiles/fake_obstacle_node.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_obstacle_node.dir/build.make CMakeFiles/fake_obstacle_node.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_obstacle_node.dir/build.make CMakeFiles/fake_obstacle_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=3,4 "Built target fake_obstacle_node"
-.PHONY : CMakeFiles/fake_obstacle_node.dir/all
+CMakeFiles/vehicle_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vehicle_node.dir/build.make CMakeFiles/vehicle_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vehicle_node.dir/build.make CMakeFiles/vehicle_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=7,8 "Built target vehicle_node"
+.PHONY : CMakeFiles/vehicle_node.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/fake_obstacle_node.dir/rule: cmake_check_build_system
+CMakeFiles/vehicle_node.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/fake_obstacle_node.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/vehicle_node.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles 0
-.PHONY : CMakeFiles/fake_obstacle_node.dir/rule
+.PHONY : CMakeFiles/vehicle_node.dir/rule
 
 # Convenience name for target.
-fake_obstacle_node: CMakeFiles/fake_obstacle_node.dir/rule
-.PHONY : fake_obstacle_node
+vehicle_node: CMakeFiles/vehicle_node.dir/rule
+.PHONY : vehicle_node
 
 # codegen rule for target.
-CMakeFiles/fake_obstacle_node.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_obstacle_node.dir/build.make CMakeFiles/fake_obstacle_node.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=3,4 "Finished codegen for target fake_obstacle_node"
-.PHONY : CMakeFiles/fake_obstacle_node.dir/codegen
+CMakeFiles/vehicle_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vehicle_node.dir/build.make CMakeFiles/vehicle_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=7,8 "Finished codegen for target vehicle_node"
+.PHONY : CMakeFiles/vehicle_node.dir/codegen
 
 # clean rule for target.
-CMakeFiles/fake_obstacle_node.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_obstacle_node.dir/build.make CMakeFiles/fake_obstacle_node.dir/clean
-.PHONY : CMakeFiles/fake_obstacle_node.dir/clean
+CMakeFiles/vehicle_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vehicle_node.dir/build.make CMakeFiles/vehicle_node.dir/clean
+.PHONY : CMakeFiles/vehicle_node.dir/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/fake_robot_node.dir
+# Target rules for target CMakeFiles/object_detection_node.dir
 
 # All Build rule for target.
-CMakeFiles/fake_robot_node.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_robot_node.dir/build.make CMakeFiles/fake_robot_node.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_robot_node.dir/build.make CMakeFiles/fake_robot_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=5,6 "Built target fake_robot_node"
-.PHONY : CMakeFiles/fake_robot_node.dir/all
+CMakeFiles/object_detection_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_detection_node.dir/build.make CMakeFiles/object_detection_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_detection_node.dir/build.make CMakeFiles/object_detection_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=5,6 "Built target object_detection_node"
+.PHONY : CMakeFiles/object_detection_node.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/fake_robot_node.dir/rule: cmake_check_build_system
+CMakeFiles/object_detection_node.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/fake_robot_node.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/object_detection_node.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles 0
-.PHONY : CMakeFiles/fake_robot_node.dir/rule
+.PHONY : CMakeFiles/object_detection_node.dir/rule
 
 # Convenience name for target.
-fake_robot_node: CMakeFiles/fake_robot_node.dir/rule
-.PHONY : fake_robot_node
+object_detection_node: CMakeFiles/object_detection_node.dir/rule
+.PHONY : object_detection_node
 
 # codegen rule for target.
-CMakeFiles/fake_robot_node.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_robot_node.dir/build.make CMakeFiles/fake_robot_node.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=5,6 "Finished codegen for target fake_robot_node"
-.PHONY : CMakeFiles/fake_robot_node.dir/codegen
+CMakeFiles/object_detection_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_detection_node.dir/build.make CMakeFiles/object_detection_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=5,6 "Finished codegen for target object_detection_node"
+.PHONY : CMakeFiles/object_detection_node.dir/codegen
 
 # clean rule for target.
-CMakeFiles/fake_robot_node.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fake_robot_node.dir/build.make CMakeFiles/fake_robot_node.dir/clean
-.PHONY : CMakeFiles/fake_robot_node.dir/clean
+CMakeFiles/object_detection_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_detection_node.dir/build.make CMakeFiles/object_detection_node.dir/clean
+.PHONY : CMakeFiles/object_detection_node.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/aeb_visualizer_node.dir
+
+# All Build rule for target.
+CMakeFiles/aeb_visualizer_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_visualizer_node.dir/build.make CMakeFiles/aeb_visualizer_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_visualizer_node.dir/build.make CMakeFiles/aeb_visualizer_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=3,4 "Built target aeb_visualizer_node"
+.PHONY : CMakeFiles/aeb_visualizer_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/aeb_visualizer_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/aeb_visualizer_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles 0
+.PHONY : CMakeFiles/aeb_visualizer_node.dir/rule
+
+# Convenience name for target.
+aeb_visualizer_node: CMakeFiles/aeb_visualizer_node.dir/rule
+.PHONY : aeb_visualizer_node
+
+# codegen rule for target.
+CMakeFiles/aeb_visualizer_node.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_visualizer_node.dir/build.make CMakeFiles/aeb_visualizer_node.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz/CMakeFiles --progress-num=3,4 "Finished codegen for target aeb_visualizer_node"
+.PHONY : CMakeFiles/aeb_visualizer_node.dir/codegen
+
+# clean rule for target.
+CMakeFiles/aeb_visualizer_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aeb_visualizer_node.dir/build.make CMakeFiles/aeb_visualizer_node.dir/clean
+.PHONY : CMakeFiles/aeb_visualizer_node.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

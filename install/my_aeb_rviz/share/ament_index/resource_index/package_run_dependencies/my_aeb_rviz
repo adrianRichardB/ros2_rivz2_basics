@@ -1,1 +1,1 @@
-rclcpp;geometry_msgs;nav_msgs;std_msgs;tf2;tf2_ros;robot_state_publisher;gazebo_ros;ament_lint_auto;ament_cmake_cpplint
+rclcpp;geometry_msgs;nav_msgs;std_msgs;tf2;tf2_ros;robot_state_publisher;visualization_msgs;gazebo_ros;ament_lint_auto;ament_cmake_cpplint

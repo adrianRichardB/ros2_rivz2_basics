@@ -1,0 +1,84 @@
+[0.014s] Invoking command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake /Users/adrianrichardbenjamin/ros2_rviz_aeb/src/my_aeb_rviz -DCMAKE_INSTALL_PREFIX=/Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz
+[0.072s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.073s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.073s]   CMake.
+[0.073s] 
+[0.073s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.073s]   to tell CMake that the project requires at least <min> but has been updated
+[0.073s]   to work with policies introduced by <max> or earlier.
+[0.073s] 
+[0.073s] 
+[0.645s] -- The C compiler identification is Clang 19.1.7
+[0.798s] -- The CXX compiler identification is Clang 19.1.7
+[0.830s] -- Detecting C compiler ABI info
+[0.980s] -- Detecting C compiler ABI info - done
+[0.985s] -- Check for working C compiler: /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/arm64-apple-darwin20.0.0-clang - skipped
+[0.986s] -- Detecting C compile features
+[0.986s] -- Detecting C compile features - done
+[0.993s] -- Detecting CXX compiler ABI info
+[1.140s] -- Detecting CXX compiler ABI info - done
+[1.146s] -- Check for working CXX compiler: /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/arm64-apple-darwin20.0.0-clang++ - skipped
+[1.146s] -- Detecting CXX compile features
+[1.146s] -- Detecting CXX compile features - done
+[1.176s] -- Found ament_cmake: 1.3.12 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/ament_cmake/cmake)
+[1.270s] -- Found Python3: /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/python3 (found version "3.11.13") found components: Interpreter
+[1.473s] -- Found rclcpp: 16.0.13 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rclcpp/cmake)
+[1.621s] -- Found rosidl_generator_c: 3.1.6 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rosidl_generator_c/cmake)
+[1.644s] -- Found rosidl_adapter: 3.1.6 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rosidl_adapter/cmake)
+[1.675s] -- Found rosidl_generator_cpp: 3.1.6 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rosidl_generator_cpp/cmake)
+[1.709s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.758s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.939s] -- Checking for module 'yaml-0.1'
+[2.026s] --   Found yaml-0.1, version 0.2.5
+[2.289s] -- Found rmw_implementation_cmake: 6.1.2 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rmw_implementation_cmake/cmake)
+[2.302s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/rmw_cyclonedds_cpp/cmake)
+[2.382s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[2.414s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.588s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.589s] -- Found Threads: TRUE
+[2.700s] -- Found std_msgs: 4.9.0 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/std_msgs/cmake)
+[2.737s] -- Found visualization_msgs: 4.9.0 (/Users/adrianrichardbenjamin/miniconda3/envs/ros_env/share/visualization_msgs/cmake)
+[2.897s] -- Configuring done (2.8s)
+[2.941s] -- Generating done (0.0s)
+[2.948s] -- Build files have been written to: /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz
+[2.952s] Invoked command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake /Users/adrianrichardbenjamin/ros2_rviz_aeb/src/my_aeb_rviz -DCMAKE_INSTALL_PREFIX=/Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz
+[2.954s] Invoking command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --build /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz -- -j8 -l8
+[3.033s] [ 25%] Building CXX object CMakeFiles/aeb_control_node.dir/src/aeb_control_node.cpp.o
+[3.033s] [ 25%] Building CXX object CMakeFiles/vehicle_node.dir/src/vehicle_node.cpp.o
+[3.033s] [ 37%] Building CXX object CMakeFiles/aeb_visualizer_node.dir/src/aeb_visualizer_node.cpp.o
+[3.033s] [ 50%] Building CXX object CMakeFiles/object_detection_node.dir/src/object_detection_node.cpp.o
+[5.708s] [ 62%] Linking CXX executable object_detection_node
+[5.797s] [ 62%] Built target object_detection_node
+[7.522s] [ 75%] Linking CXX executable aeb_control_node
+[7.551s] [ 87%] Linking CXX executable vehicle_node
+[7.636s] [ 87%] Built target aeb_control_node
+[7.638s] [ 87%] Built target vehicle_node
+[8.648s] [100%] Linking CXX executable aeb_visualizer_node
+[8.719s] [100%] Built target aeb_visualizer_node
+[8.732s] Invoked command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --build /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz -- -j8 -l8
+[8.848s] Invoking command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --install /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz
+[8.858s] -- Install configuration: ""
+[8.858s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/aeb_control_node
+[8.858s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/vehicle_node
+[8.859s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/object_detection_node
+[8.859s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/lib/my_aeb_rviz/aeb_visualizer_node
+[8.859s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/launch
+[8.859s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/launch/rviz_sim.launch.py
+[8.859s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/config
+[8.859s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/config/aeb_config.rviz
+[8.860s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/ament_index/resource_index/package_run_dependencies/my_aeb_rviz
+[8.860s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/ament_index/resource_index/parent_prefix_path/my_aeb_rviz
+[8.860s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/environment/ament_prefix_path.sh
+[8.861s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/environment/ament_prefix_path.dsv
+[8.861s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/environment/path.sh
+[8.861s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/environment/path.dsv
+[8.861s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/local_setup.bash
+[8.862s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/local_setup.sh
+[8.862s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/local_setup.zsh
+[8.862s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/local_setup.dsv
+[8.862s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/package.dsv
+[8.863s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/ament_index/resource_index/packages/my_aeb_rviz
+[8.863s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/cmake/my_aeb_rvizConfig.cmake
+[8.863s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/cmake/my_aeb_rvizConfig-version.cmake
+[8.863s] -- Installing: /Users/adrianrichardbenjamin/ros2_rviz_aeb/install/my_aeb_rviz/share/my_aeb_rviz/package.xml
+[8.865s] Invoked command in '/Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) SHLVL=2 _=/usr/bin/env /Users/adrianrichardbenjamin/miniconda3/envs/ros_env/bin/cmake --install /Users/adrianrichardbenjamin/ros2_rviz_aeb/build/my_aeb_rviz
